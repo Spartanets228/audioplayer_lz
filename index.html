@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Аудиоплеер</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="player-container">
+
+
+        <div class="track-list">
+            <h2>🎶 Список треков</h2>
+            <ul id="trackList">
+                <li data-src="tracks/Rammstein - Du hast.mp3"
+                    data-title="Du hast"
+                    data-artist="Rammstein"
+                    data-cover="alboms/rammstein_1.jpg">Rammstein - Du hast</li>
+
+                <li data-src="tracks/Rammstein - Du riechst so gut.mp3"
+                    data-title="Du riechst so gut"
+                    data-artist="Rammstein"
+                    data-cover="alboms/rammstein_2.jpg">Rammstein - Du riechst so gut</li>
+
+                <li data-src="tracks/Король и Шут - Двухголовый отпрыск.mp3"
+                    data-title="Двухголовый отпрыск"
+                    data-artist="Король и Шут"
+                    data-cover="alboms/kish_1.jpg">Король и Шут - Двухголовый отпрыск</li>
+
+                <li data-src="tracks/Король и Шут - Дурак и молния.mp3"
+                    data-title="Дурак и молния"
+                    data-artist="Король и Шут"
+                    data-cover="alboms/kish_2.jpg">Король и Шут - Дурак и молния</li>
+
+                <li data-src="tracks/Король и Шут - Кукла Колдуна.mp3"
+                    data-title="Кукла Колдуна"
+                    data-artist="Король и Шут"
+                    data-cover="alboms/kish_3.jpg">Король и Шут - Кукла Колдуна</li>
+
+                <li data-src="tracks/Rammstein - Mein Herz Brennt.mp3"
+                    data-title="Mein Herz Brennt"
+                    data-artist="Rammstein"
+                    data-cover="alboms/rammstein_4.jpg">Rammstein - Mein Herz Brennt</li>
+
+                <li data-src="tracks/Rammstein - Mutter.mp3"
+                    data-title="Mutter"
+                    data-artist="Rammstein"
+                    data-cover="alboms/rammstein_3.jpg">Rammstein - Mutter</li>
+
+                <li data-src="tracks/Король и Шут - Некромант.mp3"
+                    data-title="Некромант"
+                    data-artist="Король и Шут"
+                    data-cover="alboms/kish_4.jpg">Король и Шут - Некромант</li>
+
+                <li data-src="tracks/Король и Шут - Проклятый старый дом.mp3"
+                    data-title="Проклятый старый дом"
+                    data-artist="Король и Шут"
+                    data-cover="alboms/kish_5.jpg">Король и Шут - Проклятый старый дом</li>
+
+                <li data-src="tracks/Король и Шут - Прыгну Со Скалы.mp3"
+                    data-title="Прыгну Со Скалы"
+                    data-artist="Король и Шут"
+                    data-cover="alboms/kish_6.jpg">Король и Шут - Прыгну Со Скалы</li>
+
+                <li data-src="tracks/Король и Шут - Смельчак и ветер.mp3"
+                    data-title="Смельчак и ветер"
+                    data-artist="Король и Шут"
+                    data-cover="alboms/kish_7.jpg">Король и Шут - Смельчак и ветер</li>
+            </ul>
+        </div>
+
+
+        <div class="track-info">
+            <button id="backBtn">⬅️ Назад к списку</button>
+            <img id="trackCover" src="covers/default.jpg" alt="Обложка трека">
+            <h3 id="trackTitle">Выберите трек</h3>
+            <p id="trackArtist">—</p>
+            <audio id="audioPlayer"></audio>
+            <div class="progress-container">
+                <span id="currentTime">0:00</span>
+                <input type="range" id="progressBar" value="0" min="0" step="1">
+                <span id="duration">0:00</span>
+            </div>
+            <div class="controls">
+                <button id="prevBtn">⏮️</button>
+                <button id="togglePlayBtn">▶️</button>
+                <button id="nextBtn">⏭️</button>
+                <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="1">
+                <button id="shuffleBtn">🔀</button>
+            </div>
+        </div>
+
+        
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
